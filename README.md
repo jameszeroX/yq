@@ -1,2 +1,2 @@
 # yq
-YQ for XKeen
+yq для [XKeen](https://github.com/jameszeroX/XKeen)
