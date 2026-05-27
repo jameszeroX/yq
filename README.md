@@ -1,6 +1,7 @@
-# yq
-yq для [XKeen](https://github.com/jameszeroX/XKeen)
+# yq v4.53.2
+Утилита yq для проекта [XKeen](https://github.com/jameszeroX/XKeen)
 
-Оригинал - https://github.com/mikefarah/yq
+Пересобранные бинарники архитектуры `mipsle` и `mips` с флагом `GOMIPS=softfloat`
+Бинарник архитектуры `arm64` перезалит из официального репозитория, как есть
 
-Источник бинарников - https://archive.openwrt.org/releases/packages-24.10
+Официальный репозиторий - https://github.com/mikefarah/yq
